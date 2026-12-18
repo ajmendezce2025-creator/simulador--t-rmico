@@ -1,0 +1,29 @@
+SIMULADOR TÉRMICO DE MÓVILES — VERSIÓN INSTALABLE (PWA)
+
+ARCHIVOS
+- index.html: tu simulador original, preparado para instalación.
+- manifest.webmanifest: nombre, iconos y configuración de instalación.
+- sw.js: permite que el navegador gestione recursos guardados.
+- icons/: iconos de la aplicación.
+
+PUBLICAR CON GITHUB PAGES
+1. Entra a https://github.com/ e inicia sesión (si eres menor, hazlo con permiso y ayuda de tu madre, padre o tutor).
+2. Pulsa New repository.
+3. Pon como nombre simulador-termico y selecciona Public.
+4. Crea el repositorio.
+5. Pulsa Add file > Upload files.
+6. Sube TODO el contenido de esta carpeta (index.html, manifest.webmanifest, sw.js e icons). No subas solo el ZIP.
+7. Pulsa Commit changes.
+8. En Settings > Pages, en Build and deployment selecciona Deploy from a branch.
+9. Selecciona Branch: main y Folder: /(root), y pulsa Save.
+10. Espera a que GitHub Pages publique el sitio. La dirección tendrá este formato: https://TU-USUARIO.github.io/simulador-termico/
+
+INSTALAR
+- Android: abre la dirección en Chrome y usa el menú ⋮ > Instalar aplicación (o Añadir a pantalla de inicio).
+- iPhone: abre la dirección en Safari > Compartir > Añadir a pantalla de inicio.
+- Computadora: abre la dirección en Chrome o Edge y usa el icono Instalar si aparece.
+
+NOTAS
+- La primera carga necesita internet porque el simulador carga Tailwind CSS y la fuente Inter desde servicios externos.
+- GitHub Pages publica el contenido del repositorio; no subas contraseñas ni datos privados.
+- Esta PWA se instala desde el navegador; no aparece automáticamente en App Store ni Google Play.
